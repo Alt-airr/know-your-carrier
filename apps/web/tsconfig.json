@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "ES2022"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/api/*": ["./api/*"],
+      "@/components": ["./shared/components"],
+      "@/components/*": ["./shared/components/*"],
+      "@/hooks": ["./shared/hooks"],
+      "@/hooks/*": ["./shared/hooks/*"],
+      "@/utils": ["./shared/utils"],
+      "@/utils/*": ["./shared/utils/*"],
+      "@/constants": ["./shared/constants"],
+      "@/theme": ["./shared/theme"],
+      "@/icons/*": ["./shared/icons/*"],
+      "@/types": ["./shared/types"],
+      "@/store": ["./store"],
+      "@/modules/*": ["./modules/*"],
+      "@/models/*": ["./models/*"],
+      "@/config/*": ["./config/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

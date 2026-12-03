@@ -1,0 +1,9 @@
+{
+  "app.title": "Know Your Carrier",
+  "app.tagline": "Open-source carrier vetting on public FMCSA data",
+  "state.loading": "Loading…",
+  "state.error": "Something went wrong. Try again later.",
+  "state.empty": "Nothing here yet",
+  "home.apiStatus": "API status: {{status}}",
+  "home.apiOffline": "API is not reachable"
+}

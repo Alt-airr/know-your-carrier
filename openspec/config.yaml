@@ -1,0 +1,16 @@
+schema: spec-driven
+
+context: |
+  Know Your Carrier (KYC for freight) — open-source US carrier vetting on public FMCSA data.
+  Monorepo (pnpm workspaces): apps/web — Next.js Pages Router + TS strict +
+  styled-components + Redux Toolkit; apps/api — NestJS 11 + zod-validated config +
+  Swagger; packages/* — shared TS libs (future: fmcsa-client, scoring).
+  Conventions of record: CLAUDE.md at the repo root (toolchain commands, structure,
+  naming, testing). All public-facing text in English. No AI attribution anywhere.
+  Product spec of record: /Users/altairr/Documents/work/Projects8/rockyroad/portfolio/specs/01-carrier-fraud.md
+
+rules:
+  proposal:
+    - Scope one phase per change; name explicitly what is deferred to later changes
+  tasks:
+    - Tag every task "[FE]", "[BE]" or "[infra]"; order so the repo builds green after each task
