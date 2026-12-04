@@ -22,4 +22,19 @@ describe('validateEnv', () => {
   it('rejects an unknown NODE_ENV', () => {
     expect(() => validateEnv({ NODE_ENV: 'staging' })).toThrow(/NODE_ENV/);
   });
+
+  it('allows a missing FMCSA webkey outside production', () => {
+    const env = validateEnv({ NODE_ENV: 'development' });
+
+    expect(env.FMCSA_WEB_KEY).toBe('');
+    expect(env.FMCSA_BASE_URL).toMatch(/^https:\/\//);
+  });
+
+  it('requires an FMCSA webkey in production', () => {
+    expect(() => validateEnv({ NODE_ENV: 'production' })).toThrow(/FMCSA_WEB_KEY/);
+  });
+
+  it('rejects an FMCSA base URL that is not a URL', () => {
+    expect(() => validateEnv({ FMCSA_BASE_URL: 'mobile.fmcsa.dot.gov' })).toThrow(/FMCSA_BASE_URL/);
+  });
 });
