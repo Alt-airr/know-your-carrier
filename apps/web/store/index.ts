@@ -2,10 +2,12 @@ import { combineReducers, configureStore } from '@reduxjs/toolkit';
 import { useDispatch, useSelector } from 'react-redux';
 import type { TypedUseSelectorHook } from 'react-redux';
 
+import { carrierSearchReducer } from '@/modules/CarrierSearch/feature';
 import { homeReducer } from '@/modules/Home/feature';
 
 const rootReducer = combineReducers({
   home: homeReducer,
+  carrierSearch: carrierSearchReducer,
 });
 
 export type TRootState = ReturnType<typeof rootReducer>;

@@ -5,5 +5,11 @@
   "state.error": "Something went wrong. Try again later.",
   "state.empty": "Nothing here yet",
   "home.apiStatus": "API status: {{status}}",
-  "home.apiOffline": "API is not reachable"
+  "home.apiOffline": "API is not reachable",
+  "search.label": "Carrier number",
+  "search.placeholder": "MC-123456 or 1234567",
+  "search.submit": "Check carrier",
+  "search.hint": "Enter a DOT or MC number — the same one a carrier puts on its paperwork.",
+  "search.errorRequired": "Enter an MC or DOT number",
+  "search.errorFormat": "That does not look like an MC or DOT number. Try 1234567 or MC-123456."
 }
