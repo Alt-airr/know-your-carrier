@@ -8,10 +8,10 @@ history, and explainable fraud-risk flags built on public FMCSA data.
 
 ## Monorepo
 
-| Workspace | What |
-| --- | --- |
-| `apps/web` | Next.js frontend |
-| `apps/api` | NestJS backend — Swagger at `/docs` |
+| Workspace    | What                                                  |
+| ------------ | ----------------------------------------------------- |
+| `apps/web`   | Next.js frontend                                      |
+| `apps/api`   | NestJS backend — Swagger at `/docs`                   |
 | `packages/*` | shared libraries (planned: `fmcsa-client`, `scoring`) |
 
 ## Development
