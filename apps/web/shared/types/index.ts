@@ -5,3 +5,16 @@ export interface IGetHealthResponse {
   uptime: number;
   timestamp: string;
 }
+
+export type {
+  ICarrierAddress,
+  ICarrierAuthority,
+  ICarrierFleet,
+  ICarrierInsurance,
+  ICarrierSafety,
+  IGetCarrierProfileResponse,
+  TAuthorityStatus,
+  TCarrierLookupFailure,
+  TOperatingStatus,
+  TSafetyRating,
+} from './carrier';
